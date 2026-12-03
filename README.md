@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chethankrishnarao"><img src="https://www.gitskins.com/api/section/hero?username=chethankrishnarao&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135001971%3Fu%3D9a76a87508471f0aa728f621dad385d3906598cd%26v%3D4" alt="chethankrishnarao hero visual" /></a>
 </p>
 
-<p align="center"><b>Chethan K</b> ·Pythonr <br/><sub>Developer</sub></p>
+<p align="center"><b>Chethan K</b>  <br/><sub>Python - Developer</sub></p>
 
 <p align="center"><a href="https://github.com/chethankrishnarao">GitHub</a> · <a href="https://x.com/chetankrao2">X</a></p>
 
