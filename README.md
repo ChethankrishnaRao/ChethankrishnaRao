@@ -14,8 +14,8 @@
   <img src="https://www.gitskins.com/api/section/projects?username=chethankrishnarao&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135001971%3Fu%3D9a76a87508471f0aa728f621dad385d3906598cd%26v%3D4" alt="chethankrishnarao projects visual" />
 </p>
 
-- [Skin-Pigmentation-Disease-Analyzer](https://github.com/ChethankrishnaRao/Skin-Pigmentation-Disease-Analyzer) · ★ 0 — A comprehensive Python desktop application for analyzing facial skin pigmentation diseases using dee
-- [Offline-AI-CCTV-System-for-Shops-Offices](https://github.com/ChethankrishnaRao/Offline-AI-CCTV-System-for-Shops-Offices) · ★ 0 — It detect the normal common thing like  person, car, dog ,cat, etc.
+- [Skin-Pigmentation-Disease-Analyzer](https://github.com/ChethankrishnaRao/Skin-Pigmentation-Disease-Analyzer) ·  — A comprehensive Python desktop application for analyzing facial skin pigmentation diseases using dee
+- [Offline-AI-CCTV-System-for-Shops-Offices](https://github.com/ChethankrishnaRao/Offline-AI-CCTV-System-for-Shops-Offices) ·  — It detect the normal common thing like  person, car, dog ,cat, etc.
 
 </details>
 
