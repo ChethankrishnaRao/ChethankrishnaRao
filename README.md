@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=chethankrishnarao&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135001971%3Fu%3D9a76a87508471f0aa728f621dad385d3906598cd%26v%3D4" alt="chethankrishnarao hero visual" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chethankrishnarao"><img src="https://www.gitskins.com/api/section/hero?username=chethankrishnarao&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135001971%3Fu%3D9a76a87508471f0aa728f621dad385d3906598cd%26v%3D4" alt="chethankrishnarao hero visual" /></a>
 </p>
 
 <p align="center"><b>Chethan K</b> · Backend or systems engineer<br/><sub>Python</sub></p>
@@ -61,4 +61,4 @@
 
 </details>
 
-<p align="center"><sub>Chethan K · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Chethan K · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chethankrishnarao">GitSkins</a></sub></p>
